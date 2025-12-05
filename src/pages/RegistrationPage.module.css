@@ -1,0 +1,47 @@
+.container {
+  background-color: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 40px;
+  padding: 16px 8px;
+}
+.container form {
+  margin-bottom: 1rem;
+}
+.container form input {
+  background-color: #f2f2f2;
+  border-radius: 15px;
+  width: 90%;
+  border: none;
+  padding: 22px 15px;
+  margin: 0 auto;
+  outline: none;
+}
+input[type="text"]::placeholder {
+  font-family: "Kalameh Bold";
+  font-size: 1rem;
+  color: #28282880;
+}
+
+button {
+  width: 100%;
+  background-color: #55a3f0;
+  color: #fff;
+  font-family: "Kalameh Bold";
+  font-size: 1rem;
+  padding: 10px 10px;
+  border-radius: 15px;
+  border: none;
+  line-height: 1.5rem;
+}
+p {
+  color: red;
+  text-align: right;
+}
+a {
+  font-weight: 500;
+  color: #646cff;
+  line-height: 1rem;
+  text-decoration: inherit;
+  padding-top: 1rem;
+  display: flex;
+}

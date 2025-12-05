@@ -1,0 +1,42 @@
+table {
+  width: 100%;
+}
+.tablediv {
+  background-color: #fff;
+}
+table td {
+  color: black;
+}
+
+table tr {
+  border-bottom: 5px solid black !important;
+  /* padding-bottom: 10px; */
+  /* margin-bottom: -4px; */
+  background: #ecfbfc;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.buttonNav {
+  display: flex;
+}
+
+.pagei {
+  display: flex;
+  width: 10%;
+  text-align: center;
+  margin: 0 auto;
+  column-gap: 10px;
+}
+
+button.page-btn.tractive {
+  background-color: blue;
+}
+button.page-btn.trdeactive {
+  background-color: red;
+}
+thead {
+  background-color: #000000 !important;
+}
